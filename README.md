@@ -32,4 +32,4 @@ profile holds working examples of the deliverables I'd produce on the job.
 ### Frameworks
 NIST 800-53 Rev5 · NIST CSF · NIST RMF · SOC 2 · ISO 27001
 
-📫 [LinkedIn](https://linkedin.com/in/tahir-zawar-sayed) · your.email@gmail.com
+📫 [LinkedIn](https://linkedin.com/in/tahir-zawar-sayed) · syedtahirzawar@gmail.com
